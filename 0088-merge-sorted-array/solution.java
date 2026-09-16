@@ -1,13 +1,29 @@
 class Solution {
     public void merge(int[] nums1, int m, int[] nums2, int n) {
-        int k =nums2.length-1 ;
-      int   j=nums1.length-1 ;
-      while ( k>=0  ){
-        nums1[j]=nums2[k];
-        k--;j--;
-    
-      }
-     
-         Arrays.parallelSort(nums1);     
-    }
-}
+        int x = m-1;
+        int y = n-1;
+        int point = nums1.length-1;
+        while (y>=0 && x >=0){
+            if (nums1[x]<=nums2[y]){
+                nums1[point] = nums2[y];
+                point --;
+                y--;
+
+            }
+            else if (nums1[x]>nums2[y]){
+                nums1[point] = nums1[x];
+                 point --;
+                x--;
+            }
+            
+        }
+        if ( y != -1){
+              for(int i=0 ; i <=y;i++){
+                nums1[i] = nums2[i];
+              }
+        }
+
+
+
+      
+}}
