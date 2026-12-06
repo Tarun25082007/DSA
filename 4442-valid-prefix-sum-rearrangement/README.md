@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/valid-prefix-sum-rearrangement">Valid Prefix Sum Rearrangement</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>You are given an integer array <code>nums</code> and an integer <code>k</code>.</p>
+<p>You are given an integer array <code>nums</code> and an integer <code>k</code>.</p>
 
 <p>A <strong>rearrangement</strong> of <code>nums</code> is called <strong>valid</strong> if no <strong><span data-keyword="array-prefix">prefix</span></strong> sum is <strong>equal</strong> to <code>k</code>.</p>
 
