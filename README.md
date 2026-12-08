@@ -35,4 +35,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tarun25082007/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/Tarun25082007/DSA/tree/main/2256-minimum-average-difference/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/Tarun25082007/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
