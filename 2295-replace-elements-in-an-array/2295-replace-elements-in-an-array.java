@@ -8,6 +8,7 @@ class Solution {
         for(int i = 0 ;i<operations.length ;i++){
             temp = x.get(operations[i][0]);
             nums[temp] = operations[i][1];
+            x.remove(operations[i][0]);
             x.put(nums[temp],temp);
         }
         return nums;
