@@ -19,6 +19,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [3945-digit-frequency-score](https://github.com/Tarun25082007/DSA/tree/main/3945-digit-frequency-score/) | Easy |
 ## Math
@@ -45,6 +46,7 @@
 | ------- | ------- |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Tarun25082007/DSA/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,4 +55,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
