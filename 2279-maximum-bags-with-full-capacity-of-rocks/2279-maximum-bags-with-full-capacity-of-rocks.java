@@ -7,8 +7,7 @@ class Solution {
         int count = 0 ;
         while(!x.isEmpty() && additionalRocks - x.peek() >=0){
                     count ++;
-                    additionalRocks -= x.peek();
-                    x.remove();
+                    additionalRocks -= x.poll();
         }
     return count ;
     }
