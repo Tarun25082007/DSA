@@ -18,6 +18,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
@@ -29,6 +30,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tarun25082007/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
 ## Dynamic Programming
@@ -38,6 +40,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tarun25082007/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
@@ -59,4 +62,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 <!---LeetCode Topics End-->
