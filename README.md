@@ -19,6 +19,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1338-reduce-array-size-to-the-half](https://github.com/Tarun25082007/DSA/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Tarun25082007/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
@@ -33,6 +34,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Tarun25082007/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tarun25082007/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -69,6 +71,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
