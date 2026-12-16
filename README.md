@@ -20,6 +20,7 @@
 | ------- | ------- |
 | [1338-reduce-array-size-to-the-half](https://github.com/Tarun25082007/DSA/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Tarun25082007/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
@@ -29,6 +30,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tarun25082007/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3945-digit-frequency-score](https://github.com/Tarun25082007/DSA/tree/main/3945-digit-frequency-score/) | Easy |
 ## String
@@ -58,6 +60,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1338-reduce-array-size-to-the-half](https://github.com/Tarun25082007/DSA/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Tarun25082007/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Tarun25082007/DSA/tree/main/2256-minimum-average-difference/) | Medium |
@@ -72,6 +75,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
