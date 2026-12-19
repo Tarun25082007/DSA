@@ -67,6 +67,7 @@
 | [2256-minimum-average-difference](https://github.com/Tarun25082007/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Tarun25082007/DSA/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3701-compute-alternating-sum](https://github.com/Tarun25082007/DSA/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tarun25082007/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/Tarun25082007/DSA/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Prefix Sum
@@ -84,6 +85,7 @@
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Tarun25082007/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3701-compute-alternating-sum](https://github.com/Tarun25082007/DSA/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/Tarun25082007/DSA/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
