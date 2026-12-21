@@ -32,6 +32,7 @@
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Tarun25082007/DSA/tree/main/0292-nim-game/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Tarun25082007/DSA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tarun25082007/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3945-digit-frequency-score](https://github.com/Tarun25082007/DSA/tree/main/3945-digit-frequency-score/) | Easy |
 ## String
@@ -70,6 +71,7 @@
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Tarun25082007/DSA/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Tarun25082007/DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Tarun25082007/DSA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/Tarun25082007/DSA/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tarun25082007/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/Tarun25082007/DSA/tree/main/3925-concatenate-array-with-reverse/) | Easy |
