@@ -26,6 +26,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tarun25082007/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3945-digit-frequency-score](https://github.com/Tarun25082007/DSA/tree/main/3945-digit-frequency-score/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -46,6 +47,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tarun25082007/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Tarun25082007/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tarun25082007/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +61,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Tarun25082007/DSA/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tarun25082007/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tarun25082007/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Array
 | Problem Name | Difficulty |
@@ -86,6 +89,7 @@
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tarun25082007/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -101,6 +105,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Tarun25082007/DSA/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Tarun25082007/DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tarun25082007/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tarun25082007/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
