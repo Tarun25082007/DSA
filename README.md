@@ -32,6 +32,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Tarun25082007/DSA/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Tarun25082007/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Tarun25082007/DSA/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Tarun25082007/DSA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
@@ -119,6 +120,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Tarun25082007/DSA/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Tarun25082007/DSA/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
