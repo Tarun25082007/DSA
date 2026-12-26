@@ -18,6 +18,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0895-maximum-frequency-stack](https://github.com/Tarun25082007/DSA/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [1338-reduce-array-size-to-the-half](https://github.com/Tarun25082007/DSA/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -119,6 +120,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0895-maximum-frequency-stack](https://github.com/Tarun25082007/DSA/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/Tarun25082007/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -150,4 +152,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Tarun25082007/DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0895-maximum-frequency-stack](https://github.com/Tarun25082007/DSA/tree/main/0895-maximum-frequency-stack/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0895-maximum-frequency-stack](https://github.com/Tarun25082007/DSA/tree/main/0895-maximum-frequency-stack/) | Hard |
 <!---LeetCode Topics End-->
