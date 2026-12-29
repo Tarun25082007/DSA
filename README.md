@@ -37,6 +37,7 @@
 | [0319-bulb-switcher](https://github.com/Tarun25082007/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Tarun25082007/DSA/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1688-count-of-matches-in-tournament](https://github.com/Tarun25082007/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Tarun25082007/DSA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tarun25082007/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3894-traffic-signal-color](https://github.com/Tarun25082007/DSA/tree/main/3894-traffic-signal-color/) | Easy |
@@ -99,6 +100,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/Tarun25082007/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Tarun25082007/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3701-compute-alternating-sum](https://github.com/Tarun25082007/DSA/tree/main/3701-compute-alternating-sum/) | Easy |
