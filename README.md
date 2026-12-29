@@ -18,6 +18,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Tarun25082007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0895-maximum-frequency-stack](https://github.com/Tarun25082007/DSA/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [1338-reduce-array-size-to-the-half](https://github.com/Tarun25082007/DSA/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
@@ -72,6 +73,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Tarun25082007/DSA/tree/main/0169-majority-element/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/Tarun25082007/DSA/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Tarun25082007/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
@@ -93,6 +95,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Tarun25082007/DSA/tree/main/0169-majority-element/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
@@ -110,6 +113,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Tarun25082007/DSA/tree/main/0169-majority-element/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/Tarun25082007/DSA/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Tarun25082007/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
@@ -165,4 +169,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0895-maximum-frequency-stack](https://github.com/Tarun25082007/DSA/tree/main/0895-maximum-frequency-stack/) | Hard |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Tarun25082007/DSA/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Tarun25082007/DSA/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
