@@ -28,6 +28,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
+| [2780-minimum-index-of-a-valid-split](https://github.com/Tarun25082007/DSA/tree/main/2780-minimum-index-of-a-valid-split/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tarun25082007/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Tarun25082007/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3945-digit-frequency-score](https://github.com/Tarun25082007/DSA/tree/main/3945-digit-frequency-score/) | Easy |
@@ -82,6 +83,7 @@
 | [2256-minimum-average-difference](https://github.com/Tarun25082007/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Tarun25082007/DSA/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2780-minimum-index-of-a-valid-split](https://github.com/Tarun25082007/DSA/tree/main/2780-minimum-index-of-a-valid-split/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Tarun25082007/DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Tarun25082007/DSA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/Tarun25082007/DSA/tree/main/3701-compute-alternating-sum/) | Easy |
@@ -118,6 +120,7 @@
 | [1636-sort-array-by-increasing-frequency](https://github.com/Tarun25082007/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Tarun25082007/DSA/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
+| [2780-minimum-index-of-a-valid-split](https://github.com/Tarun25082007/DSA/tree/main/2780-minimum-index-of-a-valid-split/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Tarun25082007/DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tarun25082007/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tarun25082007/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
