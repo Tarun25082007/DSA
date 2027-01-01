@@ -77,6 +77,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Tarun25082007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Tarun25082007/DSA/tree/main/0229-majority-element-ii/) | Medium |
+| [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
 | [1338-reduce-array-size-to-the-half](https://github.com/Tarun25082007/DSA/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Tarun25082007/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
@@ -167,11 +168,13 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Tarun25082007/DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0895-maximum-frequency-stack](https://github.com/Tarun25082007/DSA/tree/main/0895-maximum-frequency-stack/) | Hard |
+| [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -185,8 +188,21 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Tarun25082007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Tarun25082007/DSA/tree/main/0229-majority-element-ii/) | Medium |
+| [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Tarun25082007/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
+## Sqrt Decomposition
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
 <!---LeetCode Topics End-->
