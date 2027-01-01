@@ -168,6 +168,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Tarun25082007/DSA/tree/main/0278-first-bad-version/) | Easy |
 | [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Tarun25082007/DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Design
@@ -205,4 +206,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1157-online-majority-element-in-subarray](https://github.com/Tarun25082007/DSA/tree/main/1157-online-majority-element-in-subarray/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Tarun25082007/DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
