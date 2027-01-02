@@ -26,6 +26,7 @@
 | [1512-number-of-good-pairs](https://github.com/Tarun25082007/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Tarun25082007/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Tarun25082007/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Tarun25082007/DSA/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Tarun25082007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/Tarun25082007/DSA/tree/main/2405-optimal-partition-of-string/) | Medium |
@@ -50,6 +51,7 @@
 | ------- | ------- |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Tarun25082007/DSA/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Tarun25082007/DSA/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Tarun25082007/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Tarun25082007/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tarun25082007/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tarun25082007/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
